@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-dotenv
+pdfplumber
+langchain
+langchain-text-splitters
+langchain-community
+langchain-nvidia-ai-endpoints
+chromadb
+sentence-transformers
+httpx
+pydantic
+requests

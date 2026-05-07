@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Research Paper Summarizer",
+  "version": "1.0",
+  "description": "AI chat to summarize and discuss research papers",
+  "permissions": [
+    "activeTab",
+    "sidePanel",
+    "storage"
+  ],
+  "action": {
+    "default_title": "Open Research Assistant"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "panel.html"
+  }
+}
